@@ -1,3 +1,8 @@
+---
+layout: default
+title: Awesome GPT-6.3 Astra
+---
+
 # Awesome GPT-6.3 Astra
 
 > **GPT-6.3 Astra 玩法大全** —— GitHub × X 双源整理
