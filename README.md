@@ -140,11 +140,7 @@ Report: when done (or stuck), write PLAYTHROUGH.md — timeline of key decisions
 | 仓库 | Stars | 玩法定位 |
 |---|:---:|---|
 | [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 575 | ⭐ 最全 X 作品索引：约 2,900 件作品 + 364 件带 Recipe，12 类，自带 agent skill |
-| [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | 1157 | AI 量化交易：回测、多空委员会、Alpaca 实盘 |
-| [unitreerobotics/unitree_robotskills](https://github.com/unitreerobotics/unitree_robotskills) | 327 | 宇树机器人技能框架，写 skill 即加任务，免训练 |
-| [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) | 318 | 14 个 AQR/Bridgewater 公开策略 + 10 个自动交易机器人 |
 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 282 | Astra + Codex + Blender 重建雨后爱丁堡老城 |
-| [maxdeg0/awesome-astra-trading](https://github.com/maxdeg0/awesome-astra-trading) | 225 | 24/7 自主量化：44 策略、13 个可跑回测、100 个 prompt |
 | [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 178 | 154+ 浏览器小游戏 + 165 条原始指令单元 |
 | [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) | 93 | 306 条 3D prompt + Persistent 蓝图（Blender / Three.js） |
 | [cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases) | 74 | 11 种语言的社区案例与用法指南 |
