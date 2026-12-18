@@ -13,6 +13,20 @@ title: Awesome GPT-6.3 Astra
 
 ---
 
+## 📚 提示词总库（45 个仓库重组）
+
+> 把 xianyu110 名下 **45 个提示词仓库**按主题重组为一个统一知识库，内容保留原文、逐条标注出处。
+
+| 分类 | 文件 | 仓库数 |
+|---|---|:---:|
+| 对话与角色提示词 | [01-chat-prompts.md](01-chat-prompts.md) | 7 |
+| AI 图像生成提示词 | [02-image-prompts.md](02-image-prompts.md) | 19 |
+| AI 视频生成提示词 | [03-video-prompts.md](03-video-prompts.md) | 6 |
+| 大模型专属玩法与案例 | [04-model-playbooks.md](04-model-playbooks.md) | 6 |
+| 工具与资源 | [05-tools-resources.md](05-tools-resources.md) | 7 |
+
+---
+
 ## 目录
 
 - [一、能力基础：先搞懂为什么能这么玩](#一能力基础先搞懂为什么能这么玩)
